@@ -1,0 +1,686 @@
+/* ================================
+   CAREER PLANNING PAGE STYLING
+================================ */
+
+.career-root {
+    min-height: 100vh;
+    background: transparent !important;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    padding-bottom: 50px;
+    position: relative;
+    overflow-x: hidden;
+    isolation: isolate;
+}
+
+.career-bg-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(rgba(2, 6, 23, 0.75), rgba(2, 6, 23, 0.75)), 
+              url('../assets/dashboard-bg.png') no-repeat center center;
+  background-size: cover;
+  filter: blur(4px);
+  transform: scale(1.05);
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* HEADER */
+.career-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(20, 20, 30, 0.8);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 14px 30px;
+}
+
+.career-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.career-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.career-back-btn {
+    background: transparent;
+    border: none;
+    color: rgba(255, 255, 255, 0.7);
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.career-back-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+.career-logo-box {
+    width: 36px;
+    height: 36px;
+    background: rgba(236, 72, 153, 0.15);
+    /* Pinkish mostly for career */
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ec4899;
+}
+
+.career-brand-text {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* MAIN CONTENT */
+.career-main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* STEPS PROGRESS */
+.career-steps {
+    margin-bottom: 40px;
+}
+
+.steps-container-new {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.step-node {
+    display: flex;
+    align-items: center;
+    flex: 1;
+}
+
+.step-node:last-child {
+    flex: 0; /* Last node doesn't need flex space for a line */
+}
+
+.step-circle-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    position: relative;
+    z-index: 2;
+}
+
+.step-circle {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    font-size: 18px;
+    background: rgba(255, 255, 255, 0.05);
+    color: rgba(255, 255, 255, 0.3);
+    border: 2px solid rgba(255, 255, 255, 0.08);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.step-circle.active {
+    background: #ec4899;
+    color: white;
+    border-color: #ec4899;
+    box-shadow: 0 0 20px rgba(236, 72, 153, 0.5);
+    transform: scale(1.1);
+}
+
+.step-circle.completed {
+    background: #ec4899;
+    color: white;
+    border-color: #ec4899;
+}
+
+.step-label-text {
+    font-size: 13px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.4);
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.step-label-text.active-text {
+    color: white;
+}
+
+.step-line-new {
+    flex: 1;
+    height: 3px;
+    background: rgba(255, 255, 255, 0.08);
+    margin: -25px 10px 0; /* Offset to align with center of circles */
+    border-radius: 2px;
+    position: relative;
+    z-index: 1;
+}
+
+.step-line-new.active-line {
+    background: #ec4899;
+    box-shadow: 0 0 10px rgba(236, 72, 153, 0.3);
+}
+
+/* HEADINGS */
+.career-title-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.career-title-section h1 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    background: linear-gradient(135deg, #fff, #ec4899);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.career-title-section p {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 16px;
+}
+
+/* FORM ELEMENTS */
+.career-label {
+    display: block;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.career-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.career-card-radio {
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.03);
+    padding: 20px;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.career-card-radio:hover {
+    border-color: rgba(236, 72, 153, 0.5);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.career-card-radio.selected {
+    border-color: #ec4899;
+    background: rgba(236, 72, 153, 0.1);
+}
+
+.radio-circle {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    margin-top: 2px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.career-card-radio.selected .radio-circle {
+    border-color: #ec4899;
+}
+
+.radio-circle-inner {
+    width: 10px;
+    height: 10px;
+    background: #ec4899;
+    border-radius: 50%;
+    opacity: 0;
+    transform: scale(0);
+    transition: 0.2s;
+}
+
+.career-card-radio.selected .radio-circle-inner {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.card-content h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.card-content p {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.5);
+    line-height: 1.4;
+}
+
+/* INPUT */
+.career-input-group {
+    margin-top: 25px;
+}
+
+.career-input {
+    width: 100%;
+    padding: 16px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.career-input:focus {
+    border-color: #ec4899;
+    box-shadow: 0 0 0 4px rgba(236, 72, 153, 0.1);
+}
+
+/* BUTTONS */
+.career-btn {
+    width: 100%;
+    padding: 16px;
+    border-radius: 12px;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.career-btn-primary {
+    background: #ec4899;
+    color: white;
+    margin-top: 20px;
+}
+
+.career-btn-primary:hover {
+    background: #db2777;
+}
+
+.career-btn-primary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.career-btn-outline {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.career-btn-outline:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+/* COMPANY CARDS */
+.company-card {
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.03);
+    padding: 16px;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.company-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.company-card.selected {
+    border-color: #ec4899;
+    background: rgba(236, 72, 153, 0.08);
+}
+
+.company-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+}
+
+.company-info {
+    display: flex;
+    gap: 12px;
+}
+
+.company-logo {
+    font-size: 24px;
+    background: rgba(255, 255, 255, 0.05);
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.company-name h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.company-name p {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.company-check {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.2s;
+}
+
+.company-card.selected .company-check {
+    background: #ec4899;
+    border-color: #ec4899;
+}
+
+.company-meta {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.meta-tag {
+    font-size: 11px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 500;
+}
+
+.meta-tag.difficulty {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.actions-row {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+/* DURATION CARDS */
+.duration-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.duration-card {
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.03);
+    padding: 20px;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.duration-card:hover {
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.duration-card.selected {
+    border-color: #ec4899;
+    background: rgba(236, 72, 153, 0.1);
+    transform: scale(1.02);
+}
+
+.duration-icon {
+    color: #ec4899;
+    margin-bottom: 5px;
+}
+
+.duration-card h3 {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.duration-card p {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.ai-note-box {
+    background: linear-gradient(90deg, rgba(236, 72, 153, 0.1), rgba(124, 58, 237, 0.1));
+    border: 1px solid rgba(236, 72, 153, 0.2);
+    padding: 16px;
+    border-radius: 12px;
+    display: flex;
+    gap: 12px;
+    margin: 30px 0;
+}
+
+/* LOADING */
+.loading-box {
+    text-align: center;
+    padding: 40px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #ec4899;
+    border-radius: 10px;
+    width: 0%;
+    transition: width 0.3s ease;
+    animation: progress 2s ease-in-out infinite;
+}
+
+@keyframes progress {
+    0% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+/* RESULT TABS */
+.tabs-list {
+    display: flex;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 4px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.tab-trigger {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    background: transparent;
+    border: none;
+    color: rgba(255, 255, 255, 0.6);
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.tab-trigger.active {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* ROADMAP ITEMS */
+.roadmap-item {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+}
+
+.roadmap-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.day-badge {
+    background: rgba(236, 72, 153, 0.15);
+    color: #ec4899;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.roadmap-task {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.task-icon {
+    color: #ec4899;
+    margin-top: 2px;
+}
+
+.task-time {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.5);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-top: 4px;
+}
+
+.roadmap-tip {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.6);
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-style: italic;
+}
+
+/* RESUME GUIDES */
+.guide-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+}
+
+.guide-section-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+.tip-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.tip-list li {
+    display: flex;
+    gap: 10px;
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.example-box {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.7);
+    font-style: italic;
+    margin-bottom: 8px;
+    border-left: 3px solid #ec4899;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .career-grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .duration-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tabs-list {
+        flex-wrap: wrap;
+    }
+
+    .step-labels {
+        display: none;
+    }
+}

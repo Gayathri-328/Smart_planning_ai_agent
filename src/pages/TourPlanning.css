@@ -1,0 +1,736 @@
+/* ===============================
+   TOUR PLANNING - PREMIUM UI
+   Same style as TourPlan Component
+================================= */
+
+.tour-root {
+  min-height: 100vh;
+  position: relative;
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  z-index: 1;
+}
+
+.tour-root::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(rgba(10, 10, 10, 0.4), rgba(10, 10, 10, 0.4)), url("../assets/tour-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  z-index: -1;
+}
+
+/* ===============================
+   HEADER
+================================= */
+.tour-header-modern {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(10, 10, 10, 0.4);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 14px 28px;
+}
+
+.tour-brand-modern {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.tour-logo-modern {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #7c3aed, #2563eb);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0px 10px 30px rgba(124, 58, 237, 0.35);
+}
+
+.tour-brand-modern h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 900;
+}
+
+/* Back Button */
+.tour-back-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  background: rgba(40,40,40,0.9);
+  border: 1px solid rgba(255,255,255,0.1);
+
+  padding: 10px 16px;
+  border-radius: 14px;
+
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tour-back-link:hover {
+  background: rgba(60,60,60,0.95);
+  transform: translateY(-1px);
+}
+
+/* ===============================
+   MAIN
+================================= */
+.tour-main {
+  max-width: 1050px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* ===============================
+   FORM CARD
+================================= */
+.tour-form-card {
+  background: rgba(20, 20, 20, 0.35);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  border-radius: 22px;
+  padding: 26px;
+
+  box-shadow: 0px 30px 60px rgba(0, 0, 0, 0.4);
+}
+
+/* Title */
+.tour-page-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.tour-page-title h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 900;
+}
+
+.tour-page-title p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.5;
+}
+
+/* Icon Box */
+.tour-icon-box {
+  width: 55px;
+  height: 55px;
+  border-radius: 18px;
+  background: rgba(124, 58, 237, 0.08);
+  color: #7c3aed;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Grid Inputs */
+.tour-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+/* Input Group */
+.tour-input-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 700;
+  color: rgba(255,255,255,0.85);
+}
+
+.tour-input-group input,
+.tour-input-group select {
+  width: 100%;
+  padding: 14px 14px;
+
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  outline: none;
+  font-size: 14px;
+
+  background: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+
+  transition: all 0.25s ease;
+}
+
+.tour-input-group input:focus,
+.tour-input-group select:focus {
+  border-color: rgba(124, 58, 237, 0.8);
+  box-shadow: 0px 0px 0px 3px rgba(124, 58, 237, 0.25);
+  transform: translateY(-1px);
+}
+
+.tour-input-group select option {
+  background: rgba(40,40,40,1);
+  color: #ffffff;
+}
+
+/* Days Info */
+.tour-days-info {
+  margin-top: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-size: 14px;
+  font-weight: 700;
+  color: #7c3aed;
+}
+
+/* Generate Button */
+.tour-generate-btn {
+  width: 100%;
+  margin-top: 22px;
+
+  padding: 14px;
+  border: none;
+  border-radius: 18px;
+
+  font-size: 15px;
+  font-weight: 900;
+
+  cursor: pointer;
+  color: white;
+
+  background: linear-gradient(135deg, #7c3aed, #2563eb);
+  box-shadow: 0px 12px 30px rgba(124, 58, 237, 0.18);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  transition: all 0.3s ease;
+}
+
+.tour-generate-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 18px 40px rgba(124, 58, 237, 0.35);
+}
+
+.tour-generate-btn:active {
+  transform: scale(0.98);
+}
+
+/* Sparkle Spin */
+.spin {
+  animation: spinAnim 1s linear infinite;
+}
+
+@keyframes spinAnim {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ===============================
+   RESULT WRAPPER
+================================= */
+.tour-result-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Plan Header */
+.tour-plan-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 10px;
+}
+
+.tour-plan-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.tour-plan-left h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.tour-plan-left p {
+  margin: 5px 0 0;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+/* New Plan Button */
+.tour-new-plan-btn {
+  background: rgba(40,40,40,0.95);
+  border: 1px solid rgba(255,255,255,0.1);
+
+  padding: 10px 16px;
+  border-radius: 14px;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  color: #ffffff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tour-new-plan-btn:hover {
+  background: rgba(60,60,60,0.95);
+  transform: translateY(-1px);
+}
+
+/* ===============================
+   TABS
+================================= */
+.tour-tabs {
+  display: flex;
+  gap: 10px;
+  padding: 8px;
+  border-radius: 16px;
+
+  background: rgba(30, 30, 30, 0.4);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  overflow-x: auto;
+}
+
+.tour-tabs::-webkit-scrollbar {
+  height: 6px;
+}
+.tour-tabs::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 10px;
+}
+
+/* Tab Buttons */
+.tour-tab-btn {
+  flex: 1;
+  min-width: 140px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  padding: 10px 14px;
+  border-radius: 14px;
+
+  border: none;
+  background: transparent;
+
+  font-size: 14px;
+  font-weight: 800;
+
+  color: rgba(255,255,255,0.6);
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.tour-tab-btn:hover {
+  color: white;
+}
+
+.tour-tab-btn.active {
+  background: rgba(124,58,237,0.2);
+  color: #7c3aed;
+  box-shadow: 0px 8px 20px rgba(124,58,237,0.2);
+}
+
+/* ===============================
+   OUTPUT CARD
+================================= */
+.output-card {
+  background: rgba(20, 20, 20, 0.3);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  border-radius: 22px;
+  padding: 22px;
+
+  box-shadow: 0px 20px 45px rgba(0, 0, 0, 0.4);
+}
+
+.output-card h2 {
+  margin: 0 0 14px;
+  font-size: 18px;
+  font-weight: 900;
+  color: #ffffff;
+}
+
+.output-card p {
+  margin: 7px 0;
+  font-size: 14px;
+  color: rgba(255,255,255,0.75);
+}
+
+.output-card b {
+  color: rgba(255,255,255,0.95);
+}
+
+/* ===============================
+   PLACES LIST
+================================= */
+.places-list {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.places-list li {
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: rgba(255,255,255,0.8);
+}
+
+.places-list li span {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 12px;
+  color: rgba(255,255,255,0.6);
+}
+
+/* ===============================
+   BUDGET TOTAL
+================================= */
+.budget-total {
+  font-size: 32px;
+  font-weight: 900;
+  color: #22c55e;
+  margin: 12px 0;
+}
+
+/* Ticket Box */
+.ticket-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 12px 14px;
+  margin-top: 14px;
+
+  border-radius: 16px;
+
+  background: rgba(40, 40, 40, 0.4);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.ticket-box p {
+  margin: 0;
+}
+
+/* ===============================
+   ITINERARY DAY BOX
+================================= */
+.day-box {
+  margin-top: 12px;
+  padding: 14px 16px;
+
+  border-radius: 18px;
+
+  background: rgba(35, 35, 35, 0.4);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  transition: 0.3s;
+}
+
+.day-box:hover {
+  border-color: rgba(124, 58, 237, 0.6);
+  transform: translateY(-2px);
+}
+
+.day-box h4 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 900;
+  color: #7c3aed;
+}
+
+.day-box p {
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.6;
+}
+
+/* ===============================
+   MAP SECTION
+================================= */
+.tour-button-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.tour-map-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 18px;
+  
+  border-radius: 16px;
+  border: 1px solid rgba(124, 58, 237, 0.5);
+  background: rgba(124, 58, 237, 0.15);
+  
+  font-size: 15px;
+  font-weight: 700;
+  color: #7c3aed;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.tour-map-btn:hover {
+  background: rgba(124, 58, 237, 0.25);
+  border-color: rgba(124, 58, 237, 0.8);
+  transform: translateY(-2px);
+  box-shadow: 0px 8px 20px rgba(124, 58, 237, 0.2);
+}
+
+.tour-generate-btn {
+  flex: 1;
+}
+
+.tour-map-container {
+  margin-top: 24px;
+  padding: 20px;
+  
+  background: rgba(25,25,25,0.95);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 22px;
+  
+  overflow: hidden;
+}
+
+.map-address-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+  padding: 14px;
+  
+  background: rgba(40,40,40,0.8);
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+.address-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.address-item .label {
+  font-size: 11px;
+  font-weight: 700;
+  color: rgba(255,255,255,0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.address-item .address {
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.address-item.from .label {
+  color: rgba(34, 197, 94, 0.7);
+}
+
+.address-item.to .label {
+  color: rgba(239, 68, 68, 0.7);
+}
+
+.route-icon {
+  color: rgba(124, 58, 237, 0.6);
+  flex-shrink: 0;
+}
+
+.map-canvas {
+  width: 100%;
+  height: 400px;
+  border-radius: 14px;
+  background: rgba(40,40,40,0.5);
+  border: 1px solid rgba(255,255,255,0.06);
+  overflow: hidden;
+}
+
+/* Leaflet overrides */
+.leaflet-container {
+  background: rgba(40,40,40,0.5);
+  border-radius: 14px;
+}
+
+.leaflet-popup {
+  border-radius: 10px;
+}
+
+.leaflet-popup-content {
+  border-radius: 10px;
+  background: rgba(25,25,25,0.95);
+  color: #ffffff;
+}
+
+/* ===============================
+   BOOKING SECTION
+================================= */
+.booking-section {
+  margin: 28px 0;
+  padding: 22px;
+  background: rgba(35,35,35,0.8);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px;
+  border-left: 4px solid #7c3aed;
+}
+
+.booking-section h3 {
+  margin: 0 0 16px 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.booking-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.booking-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  
+  background: rgba(124, 58, 237, 0.15);
+  border: 1px solid rgba(124, 58, 237, 0.4);
+  border-radius: 12px;
+  
+  color: #7c3aed;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.booking-link:hover {
+  background: rgba(124, 58, 237, 0.25);
+  border-color: rgba(124, 58, 237, 0.8);
+  transform: translateY(-2px);
+  box-shadow: 0px 8px 20px rgba(124, 58, 237, 0.2);
+  color: #a78bfa;
+}
+
+.booking-link svg {
+  flex-shrink: 0;
+}
+
+.booking-note {
+  margin-top: 24px;
+  padding: 16px;
+  background: rgba(251, 146, 60, 0.15);
+  border: 1px solid rgba(251, 146, 60, 0.4);
+  border-radius: 12px;
+  border-left: 4px solid #fb923c;
+  color: rgba(255,255,255,0.85);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ===============================
+   RESPONSIVE
+================================= */
+@media (max-width: 900px) {
+  .tour-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tour-tab-btn {
+    min-width: 120px;
+  }
+
+  .tour-plan-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .booking-links {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .tour-page-title h1 {
+    font-size: 22px;
+  }
+
+  .tour-logo-modern {
+    width: 38px;
+    height: 38px;
+  }
+
+  .tour-brand-modern h2 {
+    font-size: 16px;
+  }
+
+  .tour-tabs {
+    padding: 6px;
+  }
+
+  .booking-links {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-link {
+    padding: 12px 14px;
+    font-size: 13px;
+  }
+
+  .booking-section {
+    padding: 16px;
+    margin: 16px 0;
+  }
+}
