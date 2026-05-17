@@ -12,6 +12,14 @@ dist
 dist-ssr
 *.local
 
+# Environment variables
+.env
+.env.local
+server/.env
+
+# Test files with secrets
+scratch/test_openai_key.cjs
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
